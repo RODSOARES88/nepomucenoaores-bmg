@@ -1,14 +1,14 @@
 # Audit SharePoint · inteligência jurídica BMG
 
-Snapshot: `2026-12-15T08:59:00.971928Z`
+Snapshot: `2026-12-21T20:29:06.158434Z`
 Pasta: **inteligência jurídica BMG**
-Total de arquivos visíveis: **32**
+Total de arquivos visíveis: **33**
 
 ## 🆕 Arquivos novos a processar
 
 | Arquivo | Modificado em | Tamanho | Link |
 |---|---|---|---|
-| `Decisões - 01.12.2026 a 07.12.2026.xlsx` | 2026-12-09T12:53:20Z | 406.041 bytes | [abrir](https://escritorionepomuceno.sharepoint.com/sites/BMG/_layouts/15/Doc.aspx?sourcedoc=%7B28D39E61-ABFE-4FB3-A225-648CAB2C4E48%7D&file=Decis%C3%B5es%20-%2001.12.2026%20a%2007.12.2026.xlsx&action=default&mobileredirect=true) |
+| `Decisões - 08.12.2026 a 14.12.2026.xlsx` | 2026-12-16T14:08:33Z | 234.029 bytes | [abrir](https://escritorionepomuceno.sharepoint.com/sites/BMG/_layouts/15/Doc.aspx?sourcedoc=%7BED9F95D8-0FC7-46F6-8F9C-0399A9E4F025%7D&file=Decis%C3%B5es%20-%2008.12.2026%20a%2014.12.2026.xlsx&action=default&mobileredirect=true) |
 
 ---
 
